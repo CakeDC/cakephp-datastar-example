@@ -62,4 +62,4 @@ If you use MySQL instead of Postgres, remove the `'encoding' => 'utf8'` lines fr
 
 ## License
 
-MIT
+MIT, see [LICENSE](LICENSE).
